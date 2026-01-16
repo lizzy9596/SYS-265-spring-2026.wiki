@@ -15,3 +15,6 @@ Web settings from WKS01
 
 ### WKS01
 Username: lizzy
+
+### Lab terms:
+The only terms or topics in the lab that  was confusing is proxmox, I wasn't here much last semester and still trying to familarize myself with the platform. Here's a good guide I found: /[guide](https://noted.lol/proxmox-for-beginners)
