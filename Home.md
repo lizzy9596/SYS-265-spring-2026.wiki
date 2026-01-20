@@ -25,5 +25,6 @@ This course focuses on the tasks and issues involved in the administration of di
 * [[ Lab 00 ]]
 
 ## Projects:
+* [[ Network Management ]]
 
 ## Notes:
