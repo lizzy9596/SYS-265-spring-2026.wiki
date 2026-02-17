@@ -23,6 +23,7 @@ This course focuses on the tasks and issues involved in the administration of di
 
 ## Labs:
 * [[ Lab 00 ]]
+* [[ Docker ]]
 
 ## Projects:
 * [[ Network Management ]]
