@@ -24,6 +24,7 @@ This course focuses on the tasks and issues involved in the administration of di
 ## Labs:
 * [[ Lab 00 ]]
 * [[ Docker ]]
+* [[ Git and Linux SSH Script ]]
 
 ## Projects:
 * [[ Network Management ]]
