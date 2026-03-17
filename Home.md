@@ -25,8 +25,10 @@ This course focuses on the tasks and issues involved in the administration of di
 * [[ Lab 00 ]]
 * [[ Docker ]]
 * [[ Git and Linux SSH Script ]]
+* [[ Automation with Ansible ]]
 
 ## Projects:
 * [[ Network Management ]]
+* [[ AI with DevOps ]]
 
 ## Notes:
